@@ -47,7 +47,23 @@
         }
       }
     },
-    "Link": {
+    "Link_path": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Link_text": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Location": {
       "type": "string",
       "pluginOptions": {
         "i18n": {

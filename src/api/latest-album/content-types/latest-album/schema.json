@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "latest_albums",
+  "info": {
+    "singularName": "latest-album",
+    "pluralName": "latest-albums",
+    "displayName": "Latest Album"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Body": {
+      "type": "text"
+    },
+    "Quote": {
+      "type": "text"
+    },
+    "Link_path": {
+      "type": "string"
+    },
+    "Link": {
+      "type": "string"
+    },
+    "Artwork": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
