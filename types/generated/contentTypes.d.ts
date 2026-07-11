@@ -574,7 +574,7 @@ export interface ApiConcertConcert extends Struct.CollectionTypeSchema {
   };
 }
 
-export interface ApiLatestAlbumLatestAlbum extends Struct.CollectionTypeSchema {
+export interface ApiLatestAlbumLatestAlbum extends Struct.SingleTypeSchema {
   collectionName: 'latest_albums';
   info: {
     displayName: 'Latest Album';
@@ -600,6 +600,8 @@ export interface ApiLatestAlbumLatestAlbum extends Struct.CollectionTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     Quote: Schema.Attribute.Text;
+    Subheader: Schema.Attribute.String;
+    Subheader_link: Schema.Attribute.Component<'shared.link', true>;
     Title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -608,7 +610,7 @@ export interface ApiLatestAlbumLatestAlbum extends Struct.CollectionTypeSchema {
 }
 
 export interface ApiLatestPerformanceLatestPerformance
-  extends Struct.CollectionTypeSchema {
+  extends Struct.SingleTypeSchema {
   collectionName: 'latest_performances';
   info: {
     displayName: 'Latest Performance';

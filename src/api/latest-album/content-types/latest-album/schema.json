@@ -1,5 +1,5 @@
 {
-  "kind": "collectionType",
+  "kind": "singleType",
   "collectionName": "latest_albums",
   "info": {
     "singularName": "latest-album",
@@ -35,6 +35,14 @@
         "videos",
         "audios"
       ]
+    },
+    "Subheader": {
+      "type": "string"
+    },
+    "Subheader_link": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
     }
   }
 }
