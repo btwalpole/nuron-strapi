@@ -39,30 +39,6 @@
         }
       }
     },
-    "Quote": {
-      "type": "text",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      }
-    },
-    "Link_path": {
-      "type": "string",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      }
-    },
-    "Link_text": {
-      "type": "string",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      }
-    },
     "Location": {
       "type": "string",
       "pluginOptions": {
@@ -70,6 +46,16 @@
           "localized": true
         }
       }
+    },
+    "Quote": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.quote",
+      "repeatable": false
     }
   }
 }

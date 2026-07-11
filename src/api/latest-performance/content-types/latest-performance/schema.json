@@ -17,15 +17,6 @@
     "Body": {
       "type": "text"
     },
-    "Quote": {
-      "type": "text"
-    },
-    "Link_path": {
-      "type": "string"
-    },
-    "Link_text": {
-      "type": "string"
-    },
     "Video": {
       "type": "media",
       "multiple": false,
@@ -35,6 +26,11 @@
         "videos",
         "audios"
       ]
+    },
+    "Quote": {
+      "type": "component",
+      "component": "shared.quote",
+      "repeatable": false
     }
   }
 }

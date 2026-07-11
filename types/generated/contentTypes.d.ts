@@ -471,18 +471,6 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
-    Link_path: Schema.Attribute.String &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: true;
-        };
-      }>;
-    Link_text: Schema.Attribute.String &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: true;
-        };
-      }>;
     locale: Schema.Attribute.String;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -495,7 +483,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
         };
       }>;
     publishedAt: Schema.Attribute.DateTime;
-    Quote: Schema.Attribute.Text &
+    Quote: Schema.Attribute.Component<'shared.quote', false> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true;
@@ -587,11 +575,10 @@ export interface ApiLatestAlbumLatestAlbum extends Struct.SingleTypeSchema {
   attributes: {
     Artwork: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     Body: Schema.Attribute.Text;
+    Button: Schema.Attribute.Component<'shared.link', false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    Link: Schema.Attribute.String;
-    Link_path: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -599,7 +586,7 @@ export interface ApiLatestAlbumLatestAlbum extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
-    Quote: Schema.Attribute.Text;
+    Quote: Schema.Attribute.Component<'shared.quote', false>;
     Subheader: Schema.Attribute.String;
     Subheader_link: Schema.Attribute.Component<'shared.link', true>;
     Title: Schema.Attribute.String;
@@ -625,8 +612,6 @@ export interface ApiLatestPerformanceLatestPerformance
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    Link_path: Schema.Attribute.String;
-    Link_text: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -634,7 +619,7 @@ export interface ApiLatestPerformanceLatestPerformance
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
-    Quote: Schema.Attribute.Text;
+    Quote: Schema.Attribute.Component<'shared.quote', false>;
     Title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

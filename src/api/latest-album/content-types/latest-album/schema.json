@@ -17,15 +17,6 @@
     "Body": {
       "type": "text"
     },
-    "Quote": {
-      "type": "text"
-    },
-    "Link_path": {
-      "type": "string"
-    },
-    "Link": {
-      "type": "string"
-    },
     "Artwork": {
       "type": "media",
       "multiple": false,
@@ -43,6 +34,16 @@
       "type": "component",
       "component": "shared.link",
       "repeatable": true
+    },
+    "Quote": {
+      "type": "component",
+      "component": "shared.quote",
+      "repeatable": false
+    },
+    "Button": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
     }
   }
 }
